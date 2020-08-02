@@ -73,7 +73,7 @@ DES keys actually include parity bits, one per byte, so a 64 bit DES key is in r
 
 ## I want to build Bouncy Castle, but can't work out how to do it.  Can you make it easier for me?
 
-You may want to also ask yourself "why?" - it may not be worth it. If you want to build a provider, you'll need a Sun signing key if you are working with the Sun JCE or what you build will not work. [This page](/java/building-the-code-from-source-distributions) contains information for those who are brave enough to tread this ground.
+You may want to also ask yourself "why?" - it may not be worth it. If you want to build a provider, you'll need a Sun signing key if you are working with the Sun JCE or what you build will not work. [This page](building-the-code-from-source-distributions) contains information for those who are brave enough to tread this ground.
 
 ## The reason I need to build is so I can use `pack200` to shrink the jar. Is there another way of doing it?
 
