@@ -6,7 +6,7 @@ Welcome to the bc-java wiki!
 
 ## Porting from Older Versions (1.46 or earlier)
 
-[Changes from BC 1.46](BC-Version-2-The-post-BC-1.46-changes)
+[Changes from BC 1.46](BC-"Version-2"---The-post-BC-1.46-changes)
 
 [Porting to BC 1.47 and later](Porting-From-Earlier-BC-Releases-to-1.47-and-Later)
 
