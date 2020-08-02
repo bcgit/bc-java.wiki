@@ -1,14 +1,14 @@
 Welcome to the bc-java wiki!
 
 [Frequently Asked Questions](Frequently-Asked-Questions)
-[Provider Installation](../Provider-Installation)
+[Provider Installation](Provider-Installation)
 
 ## Porting from Older Versions (1.46 or earlier)
 
-[Changes from BC 1.46](../BC-"Version-2"---The-post-BC-1.46-changes)
-[Porting to BC 1.47 and later](../Porting-From-Earlier-BC-Releases-to-1.47-and-Later)
+[Changes from BC 1.46](BC-Version-2-The-post-BC-1.46-changes)
+[Porting to BC 1.47 and later](Porting-From-Earlier-BC-Releases-to-1.47-and-Later)
 
 ## Topics in Elliptic Curve
 
-[Support for ECDSA/ECGOST](../Support-ECDSA-ECGOST-Curves)
-[Using-the-Bouncy-Castle-Provider's-ImplicitlyCA-Facility](../Using-the-Bouncy-Castle-Provider's-ImplicitlyCA-Facility)
+[Support for ECDSA/ECGOST](Support-for-ECDSA-ECGOST-Curves)
+[Using-the-Bouncy-Castle-Provider's-ImplicitlyCA-Facility](Using-the-Bouncy-Castle-Provider's-ImplicitlyCA-Facility)
