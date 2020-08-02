@@ -14,4 +14,4 @@ hashedGen.setKeyFlags(true, KeyFlags.CERTIFY_OTHER | KeyFlags.SIGN_DATA
 
 And then pass `hashedGen.generate()` to the keyring/secret key generator as the hashed subpackets argument.
 
-**Note:** Note: a master key must always be available for use as a signing key. For this reason it is generally better to add a subkey for use for encryption where possible.
+**Note:** a master key must always be available for use as a signing key. For this reason it is generally better to add a subkey for use for encryption where possible.
