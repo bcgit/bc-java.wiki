@@ -15,3 +15,11 @@ Welcome to the bc-java wiki!
 [Support for ECDSA/ECGOST](Support-for-ECDSA,-ECGOST-Curves)
 
 [Using-the-Bouncy-Castle-Provider's-ImplicitlyCA-Facility](Using-the-Bouncy-Castle-Provider's-ImplicitlyCA-Facility)
+
+## Topics in CMS and S/MIME
+
+[The CMS and S/MIME APIs](CMS-and-S-MIME-APIs)
+
+## Topics in OpenPGP
+
+[Questions about OpenPGP](OpenPGP-Questions)
