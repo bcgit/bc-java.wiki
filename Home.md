@@ -12,6 +12,6 @@ Welcome to the bc-java wiki!
 
 ## Topics in Elliptic Curve
 
-[Support for ECDSA/ECGOST](Support-for-ECDSA-ECGOST-Curves)
+[Support for ECDSA/ECGOST](Support-for-ECDSA,-ECGOST-Curves)
 
 [Using-the-Bouncy-Castle-Provider's-ImplicitlyCA-Facility](Using-the-Bouncy-Castle-Provider's-ImplicitlyCA-Facility)
