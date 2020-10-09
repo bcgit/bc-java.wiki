@@ -23,3 +23,8 @@ Welcome to the bc-java wiki!
 ## Topics in OpenPGP
 
 [Questions about OpenPGP](OpenPGP-Questions)
+
+## Additional Information on CVEs
+
+[CVE-2018-1000180](CVE-2018-1000180)
+[CVE-2020-15522](CVE-2020-15522)
