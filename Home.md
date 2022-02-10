@@ -36,4 +36,4 @@ Welcome to the bc-java wiki!
 
 ## Trainings
 
-[Training: PKI at the edge with Bouncy Castle](Training:-PKI-at-the-edge-with-Bouncy-Castle)
+[Training: PKI at the edge with Bouncy Castle](PKI-at-the-edge-with-Bouncy-Castle)
