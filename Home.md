@@ -33,3 +33,7 @@ Welcome to the bc-java wiki!
 [CVE-2020-26939](CVE-2020-26939)
 
 [CVE-2020-28052](CVE-2020-28052)
+
+## Trainings
+
+[Training: PKI at the edge with Bouncy Castle](Training:-PKI-at-the-edge-with-Bouncy-Castle)
