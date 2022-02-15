@@ -23,6 +23,6 @@ To take full advantage of the training content, you will need a background in Ja
 * [Training - PKI at the Edge with Bouncy Castle and EJBCA](https://www.youtube.com/watch?v=W9bR014L2SQ)
 
 ## For more information
-See our documentation:  
 * [How-to guides and exercises - PKI at the Edge](https://doc.primekey.com/x/Zw3NAg)
 * [Video Tutorial - Setting up a Free Trial Version of EJBCA on AWS](https://doc.primekey.com/x/GpNcAg)
+* [Tech update – CMP in EJBCA and Bouncy Castle](https://www.ejbca.org/news/tech-update-ejbca-cmp/)
