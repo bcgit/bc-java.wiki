@@ -81,7 +81,7 @@ The BC jars for JDK 1.5 and later are all repacked using `pack200` before signin
 
 ## Is Bouncy Castle FIPS-140 certified?
 
-We now have FIPS certified API with a release version of 1.0.0. Work on 1.0.1 has also begun. Access to the unreleased 1.0.1 version is available under an early access program which we offer to people and organisations who either donate 6000 USD, or more, to the project or hold  Bouncy Castle support contracts, Bronze level or above, through [Crypto Workshop](https://www.cryptoworkshop.com/). The early access program also includes the CAVP test harness and other documentation in full source. If you are interested in donating to this effort in general you can donate at our [donations page](https://www.bouncycastle.org/donate/index.cgi) or contact us at [office@bouncycastle.org](office@bouncycastle.org) if you would like further details. The 1.0.0 version is available at https://www.bouncycastle.org/fips-java
+We now have FIPS certified API with a release version of 1.0.0. Work on 2.0.0 has also begun. Access to the unreleased FIPS version is available under an early access program which we offer to people and organisations who hold  Bouncy Castle support contracts, Entry level or above, through [Keyfactor](https://www.keyfactor.com/open-source/bouncy-castle-support/). The early access program also includes the CAVP test harness and other documentation in full source. The FIPS version is available at https://www.bouncycastle.org/fips-java
 
 ## If I am using the Bouncy Castle FIPS APIs is my application also FIPS compliant?
 
