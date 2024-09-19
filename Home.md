@@ -24,6 +24,12 @@ Welcome to the bc-java wiki!
 
 [Questions about OpenPGP](OpenPGP-Questions)
 
+## CVE Tracking Lists
+
+[BC-FJA-1.0.*](BC-FIPS-10)
+
+[BC-FJA-2.0.*](BC-FIPS-20)
+
 ## Additional Information on CVEs
 
 [CVE-2018-1000180](CVE-2018-1000180)
