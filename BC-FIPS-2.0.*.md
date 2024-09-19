@@ -1,3 +1,0 @@
-## CVE Details
-
-None listed.
