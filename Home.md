@@ -26,9 +26,9 @@ Welcome to the bc-java wiki!
 
 ## CVE Tracking Lists
 
-[BC-FJA-1.0.*](BC-FIPS-10)
+[BC-FJA-1.0.*](BC-FIPS-1.0.X)
 
-[BC-FJA-2.0.*](BC-FIPS-20)
+[BC-FJA-2.0.*](BC-FIPS-2.0.X)
 
 ## Additional Information on CVEs
 
