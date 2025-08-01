@@ -54,6 +54,14 @@ Welcome to the bc-java wiki!
 
 [CVE‐2024‐34447](CVE‐2024‐34447)
 
+Please note we are in the final process of becoming a CNA, once this has been resolved will we have CVE numbers for the following:
+
+[CVE‐2025‐XXXX1](CVE‐2025‐XXXX1)
+
+[CVE‐2025‐XXXX2](CVE‐2025‐XXXX2)
+
+[CVE‐2025‐XXXX3](CVE‐2025‐XXXX3)
+
 ## Trainings
 
 [Training: PKI at the edge with Bouncy Castle](PKI-at-the-edge-with-Bouncy-Castle)
