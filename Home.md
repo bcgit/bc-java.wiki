@@ -62,6 +62,10 @@ Please note we are in the final process of becoming a CNA, once this has been re
 
 [CVE‐2025‐XXXX3](CVE‐2025‐XXXX3)
 
+[CVE‐2025‐XXXX4](CVE‐2025‐XXXX4)
+
+[CVE‐2025‐XXXX5](CVE‐2025‐XXXX5)
+
 ## Trainings
 
 [Training: PKI at the edge with Bouncy Castle](PKI-at-the-edge-with-Bouncy-Castle)
