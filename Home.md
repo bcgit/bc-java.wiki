@@ -62,7 +62,7 @@ Please note we are in the final process of becoming a CNA, once this has been re
 
 [CVE‐2025‐9092](CVE‐2025‐9092)
 
-[CVE‐2025‐XXXX4](CVE‐2025‐XXXX4)
+[CVE‐2025‐9340](CVE‐2025‐9341)
 
 [CVE‐2025‐XXXX5](CVE‐2025‐XXXX5)
 
