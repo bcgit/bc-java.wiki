@@ -54,8 +54,6 @@ Welcome to the bc-java wiki!
 
 [CVE‐2024‐34447](CVE‐2024‐34447)
 
-Please note we are in the final process of becoming a CNA, once this has been resolved will we have CVE numbers for the following:
-
 [CVE‐2025‐8885](CVE‐2025‐8885)
 
 [CVE‐2025‐8916](CVE‐2025‐8916)
