@@ -56,6 +56,10 @@ Welcome to the bc-java wiki!
 
 [CVE‐2025‐8885](CVE‐2025‐8885), [CVE‐2025‐8916](CVE‐2025‐8916), [CVE‐2025‐9092](CVE‐2025‐9092), [CVE‐2025‐9340](CVE‐2025‐9340), [CVE‐2025‐9341](CVE‐2025‐9341), [CVE‐2025‐12194](CVE‐2025‐12194)
 
+### 2026
+
+[CVE‐2026‐0636](CVE‐2026‐0636)
+
 ## Trainings
 
 [Training: PKI at the edge with Bouncy Castle](PKI-at-the-edge-with-Bouncy-Castle)
