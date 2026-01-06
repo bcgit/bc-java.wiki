@@ -46,7 +46,7 @@ Welcome to the bc-java wiki!
 
 ### 2023
 
-[CVE-2023-33201](CVE-2023-33201), [CVE-2023-33202](CVE-2023-33202) 
+[CVE-2023-33201](https://github.com/bcgit/bc-java/wiki/CVE%E2%80%902023%E2%80%9033201), [CVE-2023-33202](CVE-2023-33202) 
 
 ### 2024
 
